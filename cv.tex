@@ -1,0 +1,263 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage{needspace}
+\usepackage{fontawesome5}
+\usepackage{newpxtext,newpxmath}
+\usepackage{microtype}
+\usepackage{setspace}
+
+\geometry{left=2.5cm, right=2.5cm, top=2.2cm, bottom=2.5cm}
+
+\linespread{1.08}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\definecolor{primary}{RGB}{20,55,120}
+\definecolor{rulecolor}{RGB}{160,175,210}
+\definecolor{textgray}{RGB}{60,60,60}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    citecolor=primary,
+    filecolor=primary
+}
+
+\titleformat{\section}
+    {\large\bfseries\scshape\color{primary}}{}
+    {0em}{}
+    [\vspace{1pt}{\color{rulecolor}\titlerule[0.5pt]}]
+\titlespacing{\section}{0pt}{14pt}{6pt}
+
+\titleformat{\subsection}
+    {\normalsize\bfseries\color{primary}}{}
+    {0em}{}
+\titlespacing{\subsection}{0pt}{8pt}{3pt}
+
+\newcommand{\entry}[4]{%
+    \noindent\textbf{#1}\hfill{\color{primary}\textbf{#2}}\\
+    \textit{\small\color{textgray}#3}\hfill{\small\textit{#4}}\par\vspace{3pt}
+}
+\newcommand{\contactsep}{\enspace\textcolor{rulecolor}{|}\enspace}
+\newcommand{\pill}[2]{\href{#1}{\textcolor{primary}{\footnotesize[#2]}}}
+
+\begin{document}
+\pagestyle{empty}
+
+%--- HEADER ---
+\begin{center}
+    {\fontsize{22}{26}\selectfont\bfseries\color{primary} Avner Kantor, PhD}\\[6pt]
+    {\small
+    \faEnvelope\ \href{mailto:avner.kantor@mail.huji.ac.il}{avner.kantor@mail.huji.ac.il}
+    \contactsep
+    \faGlobe\ \href{https://avnerkantor.com}{avnerkantor.com}
+    \contactsep
+    \faPhone\ +972-54-7820256
+    \contactsep
+    \mbox{Jerusalem, Israel}
+    }
+\end{center}
+
+\vspace{4pt}
+
+
+%--- RESEARCH INTERESTS ---
+\section*{Research Interests}
+{\small\color{textgray}
+Computational Social Science \textperiodcentered\
+Online Deliberation \textperiodcentered\
+Social Network Analysis \textperiodcentered\
+Data Journalism
+}
+
+%--- EDUCATION ---
+\section*{Education}
+
+\entry{University of Haifa}{2024}
+{PhD, Information \& Knowledge Management}{Haifa, Israel}
+\begin{itemize}[noitemsep,topsep=1pt,leftmargin=1.5em]
+    \item Dissertation: \textit{Online Deliberation and Data Journalism}
+    \item Advisor: Prof.\ Sheizaf Rafaeli
+\end{itemize}
+
+\entry{University of Haifa}{2019}
+{MA (research track), Information \& Knowledge Management}{Haifa, Israel}
+\begin{itemize}[noitemsep,topsep=1pt,leftmargin=1.5em]
+    \item Thesis: \textit{Data Journalism, Transparency and Interactivity}
+    \item Advisor: Prof.\ Sheizaf Rafaeli
+\end{itemize}
+
+\entry{The Hebrew University of Jerusalem}{2015}
+{MA, Philosophy Education}{Jerusalem, Israel}
+
+\entry{The Hebrew University of Jerusalem}{2010}
+{BA, Philosophy; Teaching Certificate}{Jerusalem, Israel}
+
+%--- ACADEMIC POSITIONS ---
+\section*{Academic Positions}
+
+\entry{The Hebrew University of Jerusalem}{2026--Present}
+{Guest Researcher, Federmann Center for the Study of Rationality (host: Prof.\ Ori Heffetz)}{Jerusalem, Israel}
+
+\entry{Reichman University (IDC Herzliya)}{2021--2022}
+{Adjunct Lecturer, Lauder School of Government}{Herzliya, Israel}
+\begin{itemize}[noitemsep,topsep=1pt,leftmargin=1.5em]
+    \item Taught ``Introduction to Data Science with Python for Government.''
+\end{itemize}
+
+\entry{University of Haifa}{2015--2018}
+{Research Fellow, Center for Internet Research}{Haifa, Israel}
+\begin{itemize}[noitemsep,topsep=1pt,leftmargin=1.5em]
+    \item Designed and launched \textit{OpenPISA}, an open-data platform for the OECD PISA database.
+\end{itemize}
+
+%--- PUBLICATIONS ---
+\section*{Publications}
+
+\subsection*{Journal Articles}
+
+\begin{itemize}[itemsep=5pt,leftmargin=1.5em]
+
+    \item \textbf{Kantor, A.}, \& Rafaeli, S. (2026). Fewer but more elaborate: How information accessibility filters participation and shapes online news comments. \textit{Journalism Studies}, 27(15), 2218--2241.
+    \pill{https://doi.org/10.1080/1461670X.2026.2700623}{DOI} \pill{https://osf.io/62mpt/}{OSF}
+
+\end{itemize}
+
+\subsection*{Conference Proceedings}
+
+\begin{itemize}[itemsep=5pt,leftmargin=1.5em]
+
+    \item \textbf{Kantor, A.} (forthcoming). Diagnosing and guiding students' graph interpretations with a generative AI agent. \textit{Proceedings of the Chais Conference for the Study of Innovation and Learning Technologies.}
+
+    \item \textbf{Kantor, A.}, \& Rafaeli, S. (2025). Data, sense, and sensibility: How data journalism style shapes interactivity. \textit{Selected Papers of Internet Research (AoIR).}
+    \pill{https://doi.org/10.5210/spir.v2024i0.15187}{DOI} \pill{https://osf.io/m6p9q/}{OSF}
+
+    \item \textbf{Kantor, A.}, \& Rafaeli, S. (2025). Conversations with data: How data journalism affects online comments in the \textit{New York Times}. \textit{Proceedings of HICSS-58}, 8, 2386--2395.
+    \pill{https://scholarspace.manoa.hawaii.edu/items/72f8a3c4-955e-49ff-9e16-acc63f994fd9}{ScholarSpace}
+
+    \item \textbf{Kantor, A.}, \& Rafaeli, S. (2021). Independence through data journalism. \textit{Selected Papers of Internet Research (AoIR).}
+    \pill{https://doi.org/10.5210/spir.v2021i0.12191}{DOI} \pill{https://github.com/avnerkantor/guardian}{GitHub}
+
+    \item \textbf{Kantor, A.}, \& Rafaeli, S. (2020). Open PISA: Dashboard for large educational dataset. \textit{Proceedings of the Seventh ACM Conference on Learning@Scale}, 253--256.
+    \pill{https://doi.org/10.1145/3386527.3406721}{DOI} \pill{https://opisa.org}{opisa.org}
+
+\end{itemize}
+
+\subsection*{Submitted}
+
+\begin{itemize}[itemsep=5pt,leftmargin=1.5em]
+
+    \item \textbf{Kantor, A.} Content or habit? What shapes the exchange in news comments.
+
+\end{itemize}
+
+\subsection*{Working Papers}
+
+\begin{itemize}[itemsep=5pt,leftmargin=1.5em]
+
+    \item \textbf{Kantor, A.} Blame that sticks: Responsibility frames in inflation news and how readers keep them.
+
+    \item \textbf{Kantor, A.} The last mile: Information design after toxicity removal.
+
+    \item \textbf{Kantor, A.} When do plausible values flatten subgroup relations?
+
+    \item \textbf{Kantor, A.} Open data that cannot be told: A transparency paradox for data journalism.
+    \pill{https://opisa.org}{opisa.org}
+
+\end{itemize}
+
+\subsection*{Applied Statistics}
+
+\begin{itemize}[itemsep=5pt,leftmargin=1.5em]
+
+    \item Mor Shalom, M., \textbf{Kantor, A.}, et al. (2025). Changes in trends of visits and service utilization by mental health patients in the community: A twelve-year study in Israel. \textit{Israel Journal of Health Policy Research}.
+
+    \item Shapiro Ben David, S., \textbf{Kantor, A.}, et al. (2025). Reported penicillin allergy in Israel: Clinical outcomes and antibiotic costs in a nationwide population-based cohort study. \textit{Journal of Allergy and Clinical Immunology: Global}.
+
+    \item \textbf{Kantor, A.}, \& Kantor, D. What are the odds, Dr.\ Quinn? Submitted.
+
+    \item \textbf{Kantor, A.} (forthcoming). One shot, twenty-one balls: Can a single stroke of snooker clear the whole table? \textit{The Mathematical Intelligencer}.
+    \pill{https://arxiv.org/abs/2607.12995}{arXiv} \pill{https://github.com/avnerkantor/one-shot-twenty-one-balls}{GitHub}
+
+\end{itemize}
+
+%--- CONFERENCES WITHOUT PROCEEDINGS ---
+\section*{Conferences Without Proceedings}
+
+\begin{itemize}[itemsep=3pt,leftmargin=1.5em]
+    \item (January 2027) \textbf{Between Data and Policy: What Can We Learn from the PISA Test.} 23rd Annual Conference of the Israeli Psychometric Association, Tel Aviv-Jaffa Academic College.
+    \item (October 2026) \textbf{Information Environments Change How People Engage, Not Just Who Engages.} Behavioral Change 2026, Tel Aviv University. (Poster).
+    \item (August 2026) \textbf{Information Environments and the Structure of Political Discussion Networks.} Political Networks Conference, University of Manchester.
+    \item (July 2026) \textbf{Beyond Who Shows Up: Information Design and Online Political Discourse.} ``Elections in Times of Crisis'' Conference, Israeli Political Science Association, Reichman University.
+    \item (June 2026) \textbf{When Information Is Both Costly and Empowering: Equilibrium Selection Under Strategic Complementarities.} 42nd Annual Conference of the Israel Economic Association (IECA), Coller School of Management, Tel Aviv University.
+    \item (May 2026) \textbf{The Architecture of Evidence: How Data Journalism Restructures the Topology of Online Deliberation.} COMPTEXT Conference, University of Birmingham.
+    \item (2025) \textbf{Now You See Me: Using Generative AI to Drive Engagement with Data Visualizations.} IEEE VIS Workshop on GenAI, Vienna. (Poster).
+    \item (2025) \textbf{Modeling How Data Journalism Shapes Discussion Networks.} Israel Statistics and Data Science Association (ISDSA). (Poster).
+    \item (2020) \textbf{Does Data Journalism Engage Its Audience?} Computation + Journalism Symposium, Virtual Event.
+\end{itemize}
+
+%--- INVITED TALKS ---
+\needspace{4\baselineskip}
+\section*{Invited Talks \& Seminars}
+
+\begin{itemize}[itemsep=3pt,leftmargin=1.5em]
+    \item (December 2026) \textbf{Panelist, ``Journalism in the Age of AI: Shaping the Rules of the Game.''} Dan Department of Communication, Gershon Gordon Faculty of Social Sciences, and Coller Faculty of Management, Tel Aviv University.
+    \pill{https://aijournalism.co.il/}{Conference site}
+    \item (2025) \textbf{Data journalism and online deliberation.} Dan Department of Communication, Tel Aviv University.
+    \item (2025) \textbf{Data journalism and online deliberation.} Department of Communication Studies, Ben-Gurion University of the Negev.
+    \item (2024) \textbf{Data journalism and learning analytics.} \textit{Learning Analytics Caf\'e} MOOC (Prof.\ Ido Roll), Faculty of Education in Science and Technology, Technion.
+\end{itemize}
+
+%--- PROFESSIONAL EXPERIENCE ---
+\needspace{4\baselineskip}
+\section*{Professional Experience}
+
+\entry{Israel Central Bureau of Statistics (CBS)}{2024--Present}
+{Statistician, Statistical Methodology Department}{Jerusalem, Israel}
+\begin{itemize}[noitemsep,topsep=1pt,leftmargin=1.5em]
+    \item Investigating the replacement of traditional official statistical methods with deep learning models to improve accuracy and efficiency.
+\end{itemize}
+
+\entry{Maccabi Health Services}{2021--2024}
+{Data Scientist}{Tel Aviv, Israel}
+\begin{itemize}[noitemsep,topsep=1pt,leftmargin=1.5em]
+    \item Led research on physician burnout prediction and patient wait-time forecasting.
+    \item Conducted high-impact retrospective cohort studies on COVID-19 and drug allergies, resulting in publications in top medical journals.
+\end{itemize}
+
+\entry{Corona National Information and Knowledge Center}{2020--2021}
+{Data Scientist}{Israel}
+\begin{itemize}[noitemsep,topsep=1pt,leftmargin=1.5em]
+    \item Conducted rapid research on vaccine effectiveness and infection patterns to inform national policy.
+\end{itemize}
+
+\entry{Center for Educational Technology (CET)}{2018--2020}
+{Data Scientist}{Tel Aviv, Israel}
+\begin{itemize}[noitemsep,topsep=1pt,leftmargin=1.5em]
+    \item Developed adaptive learning systems by integrating psychometric modeling (IRT) with machine learning algorithms.
+\end{itemize}
+
+%--- RESEARCH GRANTS ---
+\section*{Research Grants}
+
+\begin{itemize}[noitemsep,topsep=1pt,leftmargin=1.5em]
+    \item \textbf{Trump Family Foundation} (2015--2020): \$120,000 for the Open PISA Project (PI: Prof.\ Sheizaf Rafaeli; co-investigator).
+    \item \textbf{AllCloud Co.} (2017): \$11,000 for cloud hosting support.
+    \item \textbf{DAAD Center for German Studies} (2010--2011): \$10,000 for ``Narrative, Dreams, Imagination'' (PI: Dr.\ Jen Glaser; co-investigator).
+\end{itemize}
+
+%--- SERVICE ---
+\section*{Service}
+{\small Reviewer: International Communication Association (ICA); Hawaii International Conference on System Sciences (HICSS); \textit{Public Understanding of Science}; ACM CHI; ACM CSCW.}
+
+
+\end{document}
