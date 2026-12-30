@@ -177,3 +177,6 @@ footer{border-top:1px solid var(--rule);padding:1.8rem 0;text-align:center;color
 .content .books .meta{color:var(--muted);font-size:.9rem;margin:0 0 .7rem;line-height:1.45}
 .content .books p{font-size:.97rem;line-height:1.65;margin:0}
 @media (max-width:640px){.books{grid-template-columns:1fr}.books img{max-width:260px}}
+
+/* page title kept for search engines and screen readers only */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
